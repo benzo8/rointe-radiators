@@ -1,11 +1,15 @@
-# Nexa Preview (non-HACS)
+# Repository Archived
 
-This fork contains Nexa support via WebSocket and is **not HACS-ready**.
-It is provided **as-is**, without warranty or support guarantees.
+This repository is **archived** and kept only for curiosity and historical reference.
+
+Active development has moved to:
+`https://github.com/JYewman/rointe_integration`
+
+Please use that project instead of this one.
 
 ## Important migration note
 
-When you configure this integration for Nexa, Home Assistant will treat it as a
+When you move from this integration to the newer one, Home Assistant will treat it as a
 new installation. All devices will get new entity IDs, so you must update any
 existing automations, scripts, and dashboards that referenced the old IDs.
 
@@ -35,5 +39,4 @@ Please follow these steps:
 3. Restart Home Assistant (it should auto-install the `websocket-client` dependency).
 4. Add the integration from Settings -> Devices & Services -> Add Integration -> *Rointe Heaters*.
 5. Select **Nexa** as the API type in the config flow.
-
 
